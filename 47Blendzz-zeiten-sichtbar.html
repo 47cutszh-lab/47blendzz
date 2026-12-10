@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080a0b">
+<title>47BLENDZZ – Barber Zürich</title>
+<style>
+:root{--bg:#080a0b;--panel:#101516;--line:#263234;--cyan:#00eee5;--white:#f3f5f5;--muted:#8e999a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+.wrap{width:min(720px,92%);margin:auto}a{color:inherit;text-decoration:none}
+header{height:55px;position:sticky;top:0;z-index:9;background:#080a0bf5;border-bottom:1px solid #20292a}
+nav{height:55px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:18px;font-weight:1000;letter-spacing:1px}.brand span{color:var(--cyan)}
+.cta,.btn{display:inline-block;background:var(--cyan);color:#001312;padding:11px 15px;font-size:11px;font-weight:1000;letter-spacing:1px;border:0}
+.hero{min-height:335px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#080a0b}
+.hero-in{padding:55px 0}.eyebrow{color:var(--cyan);font-size:10px;letter-spacing:2px;font-weight:bold}
+h1{font-size:clamp(58px,13vw,88px);line-height:.82;letter-spacing:-4px;margin:20px 0 14px;font-weight:1000}h1 span{color:var(--cyan)}
+.hero p{font-size:13px;line-height:1.55;color:#aab4b4;max-width:390px}
+section{padding:35px 0;border-bottom:1px solid var(--line)}.tagline{font-size:9px;letter-spacing:2px;color:var(--cyan);font-weight:bold;text-transform:uppercase}
+h2{font-size:35px;line-height:.95;margin:10px 0 19px;letter-spacing:-1px}
+.price-row{display:flex;justify-content:space-between;padding:15px 0;border-top:1px solid var(--line);font-size:13px;font-weight:bold}.price-row:last-child{border-bottom:1px solid var(--line)}.price{color:var(--cyan)}
+.booking{border:1px solid #293638;padding:13px;background:#0b1011}
+.step{font-size:9px;letter-spacing:1.5px;color:#a6b1b2;font-weight:bold;margin:17px 0 8px;text-transform:uppercase}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.tile{min-height:39px;padding:8px 5px;border:1px solid #2c393b;background:#0a0f10;color:#cbd3d3;text-align:center;font-size:11px;font-weight:bold;cursor:pointer}
+.tile small{display:block;font-size:9px;margin-top:3px}
+.choice{position:relative;display:block;cursor:pointer}
+.choice input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.choice span{min-height:39px;padding:12px 5px;border:1px solid #2c393b;background:#0a0f10;color:#cbd3d3;text-align:center;font-size:11px;font-weight:bold;display:flex;align-items:center;justify-content:center}
+.choice input:checked+span{background:var(--cyan);border-color:var(--cyan);color:#001312}
+.choice input:focus-visible+span{outline:2px solid white;outline-offset:2px}
+.hint{font-size:10px;line-height:1.5;color:#899596;margin:8px 0}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+input,textarea{width:100%;padding:12px;background:#090e0f;border:1px solid #2c393b;color:#fff;font:inherit;font-size:12px;border-radius:0}
+.full{grid-column:1/-1}textarea{resize:vertical}
+.submit{width:100%;margin-top:11px;padding:14px;border:0;background:var(--cyan);color:#001312;font-size:11px;font-weight:1000;letter-spacing:1px;cursor:pointer}
+.info-row{padding:12px 0;border-top:1px solid var(--line);font-size:12px;color:#d7dddd}.info-row strong{display:block;color:var(--cyan);font-size:10px;letter-spacing:1px;margin-bottom:4px}
+footer{padding:22px 0;color:#7e8b8c;font-size:10px}.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:420px){.wrap{width:92%}.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.fields{grid-template-columns:1fr}.full{grid-column:auto}h2{font-size:31px}}
+</style></head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#start">47<span>BLENDZ</span></a><a class="cta" href="#booking">SLOT SICHERN</a></nav></div></header>
+<main>
+<section class="hero" id="start"><div class="wrap hero-in"><div class="eyebrow">BARBER · ZÜRICH</div><h1>FRESH<br><span>FADE.</span></h1><p>Saubere Übergänge und frische Haarschnitte. Wähle deinen Termin bei 47BLENDZZ.</p><a class="btn" href="#booking">SLOT SICHERN</a></div></section>
+<section id="booking"><div class="wrap"><div class="tagline">Terminbuchung</div><h2>SLOT SICHERN</h2>
+<div class="booking">
+<div class="step">Service wählen</div>
+<div class="tiles">
+<label class="choice service-choice">
+<input type="radio" name="service" value="Haarschnitt – 10.– CHF" checked required>
+<span>HAARSCHNITT <small>10.– CHF</small></span>
+</label>
+</div>
+<div class="step">Termin wählen</div>
+<div class="step">FREITAG</div>
+<div class="tiles">
+<label class="choice"><input type="radio" name="slot" value="Freitag 15:50" required><span>15:50</span></label>
+<label class="choice"><input type="radio" name="slot" value="Freitag 16:20"><span>16:20</span></label>
+<label class="choice"><input type="radio" name="slot" value="Freitag 16:50"><span>16:50</span></label>
+<label class="choice"><input type="radio" name="slot" value="Freitag 17:20"><span>17:20</span></label>
+</div>
+<div class="step">SAMSTAG</div>
+<div class="tiles">
+<label class="choice"><input type="radio" name="slot" value="Samstag 14:00"><span>14:00</span></label>
+<label class="choice"><input type="radio" name="slot" value="Samstag 14:30"><span>14:30</span></label>
+<label class="choice"><input type="radio" name="slot" value="Samstag 15:00"><span>15:00</span></label>
+<label class="choice"><input type="radio" name="slot" value="Samstag 15:30"><span>15:30</span></label>
+<label class="choice"><input type="radio" name="slot" value="Samstag 16:00"><span>16:00</span></label>
+<label class="choice"><input type="radio" name="slot" value="Samstag 16:30"><span>16:30</span></label>
+<label class="choice"><input type="radio" name="slot" value="Samstag 17:00"><span>17:00</span></label>
+<label class="choice"><input type="radio" name="slot" value="Samstag 17:30"><span>17:30</span></label>
+</div>
+<div class="step">SONNTAG</div>
+<div class="tiles">
+<label class="choice"><input type="radio" name="slot" value="Sonntag 14:00"><span>14:00</span></label>
+<label class="choice"><input type="radio" name="slot" value="Sonntag 14:30"><span>14:30</span></label>
+<label class="choice"><input type="radio" name="slot" value="Sonntag 15:00"><span>15:00</span></label>
+<label class="choice"><input type="radio" name="slot" value="Sonntag 15:30"><span>15:30</span></label>
+<label class="choice"><input type="radio" name="slot" value="Sonntag 16:00"><span>16:00</span></label>
+<label class="choice"><input type="radio" name="slot" value="Sonntag 16:30"><span>16:30</span></label>
+</div>
+<div class="step">Deine Angaben</div>
+<form id="bookingForm"><div class="fields">
+<input class="full" id="name" placeholder="Name" required>
+<input id="phone" type="tel" placeholder="Handynummer" required>
+<input id="email" type="email" placeholder="E-Mail-Adresse" required>
+</div><button class="submit" type="submit">TERMIN BUCHEN</button></form>
+<p class="hint">Deine Terminanfrage wird an 47cutszh@gmail.com gesendet. Der Termin ist erst nach Bestätigung verbindlich.</p>
+</div></div></section>
+<section id="standort"><div class="wrap"><div class="tagline">So findest du uns</div><h2>STANDORT</h2>
+<div class="info-row"><strong>ADRESSE</strong>Langrütstrasse 139, 8047 Zürich<br><a class="btn" style="margin-top:10px" href="https://www.google.com/maps/dir/?api=1&amp;destination=Langr%C3%BCtstrasse%20139%2C%208047%20Z%C3%BCrich%2C%20Switzerland" target="_blank" rel="noopener">ROUTE PLANEN MIT GOOGLE MAPS</a></div>
+<div class="info-row"><strong>KONTAKT</strong><a href="mailto:47cutszh@gmail.com">47cutszh@gmail.com</a></div>
+<div class="info-row"><strong>ÖFFNUNGS- / TERMINZEITEN</strong>Freitag: 15:50–17:20 Uhr<br>Samstag: 14:00–17:30 Uhr<br>Sonntag: 14:00–16:30 Uhr</div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><strong>47BLENDZZ</strong><span>© <span id="year"></span> 47BLENDZZ</span><a href="mailto:47cutszh@gmail.com">47cutszh@gmail.com</a></div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+document.getElementById('bookingForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  const slotChoice = document.querySelector('input[name="slot"]:checked');
+  if (!slotChoice) {
+    alert('Bitte wähle einen Termin aus.');
+    return;
+  }
+
+  const body = encodeURIComponent(
+    'Hallo 47BLENDZZ,\n\nich möchte einen Haarschnitt-Termin anfragen.\n\n' +
+    'Name: ' + document.getElementById('name').value.trim() + '\n' +
+    'Telefon: ' + document.getElementById('phone').value.trim() + '\n' +
+    'E-Mail: ' + document.getElementById('email').value.trim() + '\n' +
+    'Termin: ' + slotChoice.value + ' Uhr\n' +
+    'Service: ' + document.querySelector('input[name="service"]:checked').value + '\n\nViele Grüße'
+  );
+  window.location.href = 'mailto:47cutszh@gmail.com?subject=' +
+    encodeURIComponent('Terminanfrage 47BLENDZZ') + '&body=' + body;
+});
+</script></body></html>
